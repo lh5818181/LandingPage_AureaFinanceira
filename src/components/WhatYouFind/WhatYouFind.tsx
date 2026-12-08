@@ -1,5 +1,4 @@
 // components/WhatYouFind.tsx
-import React from 'react';
 import styles from './WhatYouFind.module.css';
 
 const WhatYouFind = () => {
